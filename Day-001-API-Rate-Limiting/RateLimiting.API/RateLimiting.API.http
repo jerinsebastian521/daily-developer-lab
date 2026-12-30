@@ -1,0 +1,6 @@
+@RateLimiting.API_HostAddress = http://localhost:5080
+
+GET {{RateLimiting.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
